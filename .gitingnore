@@ -1,0 +1,25 @@
+# OS files
+.DS_Store
+
+# Logs
+logs/
+*.log
+
+# Secrets
+.env
+*.key
+*.pem
+
+# Terraform
+*.tfstate
+*.tfstate.backup
+.terraform/
+
+# Python
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+
+
